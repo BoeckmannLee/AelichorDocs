@@ -1,43 +1,45 @@
-# Website
+# Aelichor Workshop documentation
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
+Docusaurus home for Aelichor Workshop products on Fab. Requires Node.js 20 or later.
 
-## Installation
-
-```bash
-npm install
+```sh
+npm ci
+npm start
 ```
 
-**Note**: feel free to use the package manager of your choice.
+Open the Local URL printed by Docusaurus (normally http://localhost:3000/AelichorDocs/).
 
-## Local Development
-
-```bash
-npm run start
+```sh
+npm run typecheck
+npm run build
+npm run serve
 ```
 
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
+`build/` is the deployable static site. Broken page links, Markdown links, and anchors fail the build.
 
-## Build
+## Production configuration
 
-```bash
+The existing GitHub Pages configuration is preserved: `https://boeckmannlee.github.io/AelichorDocs/`, repository `BoeckmannLee/AelichorDocs`. Builds include canonical URLs and a sitemap for that destination. This migration only changes the local checkout; publishing is a separate step.
+
+To use a different host, set `SITE_URL` to its origin and `BASE_URL` to its path with leading and trailing slashes. For example, to build at a custom domain's root (replace the example domain before running):
+
+```powershell
+$env:SITE_URL = 'https://docs.example.com'
+$env:BASE_URL = '/'
 npm run build
 ```
 
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
+## Content
 
-## Deployment
+- `docs/products.md`: product index.
+- `docs/stylized-liquid-toolkit/`: 28 migrated manual pages plus a downloads page.
+- `static/downloads/stylized-liquid-toolkit/`: offline manual, original Markdown ZIP, material inventory, manifest, and texture provenance.
+- `sidebars.ts`: product groups and chapter order.
 
-Using SSH:
+To add a product, create its own directory under `docs/`, add a category in `sidebars.ts`, add it to `docs/products.md` and the homepage, and add its navbar entry in `docusaurus.config.ts`.
 
-```bash
-USE_SSH=true npm run deploy
-```
+## Migration provenance
 
-Not using SSH:
+The Stylized Liquid Toolkit 1.0.1 documentation was copied from the existing ChatGPT Site's local source at `sites/stylized-liquid-toolkit-docs/dist` in the StylizedLiquidUI workspace. That working copy contains the November 21, 2026 reviewed updates, including Niagara bubbles, beyond the last published Site snapshot. All 28 Markdown pages were retained. Navigation links were adapted to Docusaurus; technical tables, API identifiers, defaults, product links, and notices were preserved.
 
-```bash
-GIT_USER=<Your GitHub username> npm run deploy
-```
-
-If you are using GitHub Pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+The offline manual, inventory, manifest, and texture provenance remain byte-for-byte copies of that reviewed source. The ZIP packages the original source files without content changes. `migration/stylized-liquid-toolkit.json` records source hashes and destination paths. The ChatGPT Site remains available during the transition.

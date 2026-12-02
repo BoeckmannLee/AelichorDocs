@@ -1,43 +1,49 @@
 import type {ReactNode} from 'react';
-import clsx from 'clsx';
 import Link from '@docusaurus/Link';
-import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
+import useBaseUrl from '@docusaurus/useBaseUrl';
 import Layout from '@theme/Layout';
-import HomepageFeatures from '@site/src/components/HomepageFeatures';
 import Heading from '@theme/Heading';
-
 import styles from './index.module.css';
 
-function HomepageHeader() {
-  const {siteConfig} = useDocusaurusContext();
-  return (
-    <header className={clsx('hero hero--primary', styles.heroBanner)}>
-      <div className="container">
-        <Heading as="h1" className="hero__title">
-          {siteConfig.title}
-        </Heading>
-        <p className="hero__subtitle">{siteConfig.tagline}</p>
-        <div className={styles.buttons}>
-          <Link
-            className="button button--secondary button--lg"
-            to="/docs/intro">
-            Docusaurus Tutorial - 5min ⏱️
-          </Link>
-        </div>
-      </div>
-    </header>
-  );
-}
-
 export default function Home(): ReactNode {
-  const {siteConfig} = useDocusaurusContext();
   return (
-    <Layout
-      title={`Hello from ${siteConfig.title}`}
-      description="Description will go into a meta tag in <head />">
-      <HomepageHeader />
+    <Layout title="Product documentation" description="Installation, integration guides, and material references for Aelichor Workshop products on Fab.">
       <main>
-        <HomepageFeatures />
+        <header className={styles.hero}>
+          <div className="container">
+            <p className={styles.eyebrow}>AELICHOR WORKSHOP / DOCUMENTATION</p>
+            <Heading as="h1">From first install<br />to your next creation.</Heading>
+            <p className={styles.intro}>Practical guides and detailed references for our products on Fab. Choose a product to get started.</p>
+            <Link className="button button--primary button--lg" to="/docs/products">Browse documentation</Link>
+          </div>
+        </header>
+        <section className={`container ${styles.products}`} aria-labelledby="products-title">
+          <div className={styles.sectionHeading}>
+            <Heading as="h2" id="products-title">Product library</Heading>
+            <span>Guides, examples, and reference</span>
+          </div>
+          <article className={styles.product}>
+            <div className={styles.productArt}>
+              <img src={useBaseUrl('/img/liquid-toolkit.svg')} alt="" width="120" height="120" />
+              <span>STYLIZED LIQUID TOOLKIT</span>
+            </div>
+            <div className={styles.productContent}>
+              <p className={styles.meta}>UNREAL ENGINE 5.8 <span>VERSION 1.0.1</span></p>
+              <Heading as="h3">Stylized Liquid Toolkit</Heading>
+              <p>Expressive liquid for UMG and world-space flasks. Set up your first widget, shape a custom vessel, and connect it to your gameplay.</p>
+              <div className={styles.tags}><span>Liquid UI</span><span>3D flasks</span><span>Niagara bubbles</span><span>Physical slosh</span></div>
+              <div className={styles.actions}>
+                <Link className="button button--primary" to="/docs/stylized-liquid-toolkit">Read the docs</Link>
+                <Link to="/docs/stylized-liquid-toolkit/quick-start">Quick start</Link>
+                <Link to="/docs/stylized-liquid-toolkit/material-parameters">Material reference</Link>
+              </div>
+            </div>
+          </article>
+          <div className={styles.resources}>
+            <div><Heading as="h2">Keep a reference close.</Heading><p>Download the searchable offline manual and full material data for Stylized Liquid Toolkit.</p></div>
+            <Link to="/docs/stylized-liquid-toolkit/downloads">Documentation downloads</Link>
+          </div>
+        </section>
       </main>
     </Layout>
   );
