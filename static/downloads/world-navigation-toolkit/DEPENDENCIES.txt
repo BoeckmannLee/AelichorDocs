@@ -1,0 +1,17 @@
+REQUIRED UNREAL ENGINE PLUGINS
+The supplied plugin and included showcase enable these Unreal Engine plugins:
+- EnhancedInput (Enhanced Input)
+- CommonUI (Common UI)
+- Niagara
+- ControlRig (Control Rig)
+- ControlRigSpline (Control Rig Spline)
+- ACLPlugin (Animation Compression Library)
+- FullBodyIK (Full Body IK)
+- ModelViewViewModel (Model View ViewModel)
+- AnimationData (Animation Data; Editor targets only)
+
+These plugins are supplied with Unreal Engine. They support the navigation/UI
+code and included template character, animation, rig and showcase content.
+The WorldNavigationToolkit.uplugin descriptor declares all nine dependencies;
+AnimationData has an Editor target allow list. No separate paid plugin or
+Polyart/Synty asset pack is required to use the supplied plugin and showcase.

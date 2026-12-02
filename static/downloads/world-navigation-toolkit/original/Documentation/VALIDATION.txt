@@ -1,0 +1,52 @@
+ARCHIVE REVISION 05 - REQUESTED SOURCE HEADER
+
+All 63 .h/.cpp files now begin with exactly:
+// Copyright Aelichor All Rights Reserved.
+
+Only the first-line publisher comment changed in these files. Build rules,
+remaining source bytes, Epic notices, assets, configuration, descriptor and
+dependency disclosure are unchanged. ZIP CRC/extraction/hash checks passed.
+No new Unreal build or gameplay run was performed for this comment change.
+
+HISTORICAL VALIDATION OF PREVIOUS REVISIONS
+
+ARCHIVE REVISION 04 - 2026-12-02
+
+Current checks: every Source file has the publisher/year header; all nine
+enabled dependencies are disclosed by exact identifier. Source changes were
+reversed mechanically to verify byte-for-byte equality with revision 03.
+All content, configuration, resources and descriptor match revision 03.
+The ZIP was CRC-tested, extracted and checked against every file hash.
+
+Build/gameplay/cook results below are retained historical results. No new
+Unreal build or gameplay run was performed for this comments/docs revision.
+
+SUBMISSION VALIDATION
+
+Unreal Engine 5.8.4 / Windows 64-bit
+
+Strict BuildPlugin succeeded for UnrealEditor Development, UnrealGame
+Development and UnrealGame Shipping, with PCH/shared PCH/unity disabled.
+No C++ compiler warnings or errors in the successful build.
+
+109 included asset packages loaded; 18 Blueprints compiled.
+The dependency audit found no original /Game or NavigationToolkit game-module
+dependency, no Synty/Polyart dependency and no asset redirectors.
+
+25 isolated solo gameplay checks passed: character/input,
+movement, jumping, looking, markers, fullscreen map, zoom, pings,
+station travel and session cleanup.
+
+20 multiplayer checks passed in two standalone game processes
+(listen host/client): replicated players/markers, normal/danger pings, matching,
+expiry, server-authoritative station travel and enemy patrol.
+
+Windows cook of the showcase map and all included plugin assets succeeded.
+This is validation of the included plugin; no four-player scalability,
+remote Internet, other-platform or packaged dedicated-server claim is made.
+
+ARCHIVE REBUILD 03
+Source and content match content revision 2.
+Prior passing build, asset, gameplay and cook checks were retained
+after verifying their source/content hashes. The new archive was
+CRC-tested, extracted and compared file by file.

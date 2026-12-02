@@ -35,6 +35,8 @@ const config: Config = {
       items: [
         {to: '/docs/products', label: 'Documentation', position: 'left'},
         {label: 'Products', position: 'left', items: [
+          {label: 'World Navigation Toolkit', to: '/docs/world-navigation-toolkit'},
+          {label: 'Aelichor Cheat Toolkit', to: '/docs/aelichor-cheat-toolkit'},
           {label: 'Stylized Liquid Toolkit', to: '/docs/stylized-liquid-toolkit'},
         ]},
       ],
@@ -44,11 +46,15 @@ const config: Config = {
       links: [
         {title: 'Documentation', items: [
           {label: 'All products', to: '/docs/products'},
+          {label: 'World Navigation Toolkit', to: '/docs/world-navigation-toolkit'},
+          {label: 'Aelichor Cheat Toolkit', to: '/docs/aelichor-cheat-toolkit'},
           {label: 'Stylized Liquid Toolkit', to: '/docs/stylized-liquid-toolkit'},
           {label: 'Quick start', to: '/docs/stylized-liquid-toolkit/quick-start'},
         ]},
         {title: 'Resources', items: [
-          {label: 'Offline manual and data', to: '/docs/stylized-liquid-toolkit/downloads'},
+          {label: 'Navigation Toolkit downloads', to: '/docs/world-navigation-toolkit/downloads'},
+          {label: 'Cheat Toolkit downloads', to: '/docs/aelichor-cheat-toolkit/downloads'},
+          {label: 'Liquid Toolkit downloads', to: '/docs/stylized-liquid-toolkit/downloads'},
           {label: 'Third-party notices', to: '/docs/stylized-liquid-toolkit/third-party-notices'},
         ]},
       ],

@@ -35,3 +35,8 @@
   .productArt > span { max-width: 9rem; text-align: left; line-height: 1.8; }
   .productContent { padding: 1.5rem; }
 }
+
+.product + .product { margin-top: 1.5rem; }
+.cheatArt { background: radial-gradient(circle at 50% 45%, #314765, #152333 72%); }
+.downloadLinks { display: flex; flex-direction: column; gap: .75rem; flex-shrink: 0; font-weight: 600; }
+.navigationArt { background: radial-gradient(circle at 50% 45%, #3c5861, #142c38 72%); }

@@ -9,7 +9,7 @@ These files accompany **Stylized Liquid Toolkit 1.0.1** for **Unreal Engine 5.8*
 | File | Contents |
 | --- | --- |
 | [Complete offline documentation ZIP](pathname:///downloads/stylized-liquid-toolkit/stylized-liquid-toolkit-docs-1.0.1.zip) | All 28 original Markdown pages, the searchable HTML manual, exported data, and provenance. Extract the ZIP and open `Manual.html`. |
-| [Searchable HTML manual](pathname:///downloads/stylized-liquid-toolkit/Manual.html) | A self-contained manual with search and Print / PDF. Save the file to read it offline. |
+| [Searchable HTML manual](pathname:///downloads/stylized-liquid-toolkit/manual/) | A self-contained manual with search and Print / PDF. Save the page to read it offline, or extract `Manual.html` from the ZIP above. |
 | [Material inventory JSON](pathname:///downloads/stylized-liquid-toolkit/MaterialInventory.json) | Full material values, overrides, and profile rows. |
 | [Documentation manifest JSON](pathname:///downloads/stylized-liquid-toolkit/DocumentationManifest.json) | Release metadata, asset counts, and the parameter-name index. |
 | [Texture provenance](pathname:///downloads/stylized-liquid-toolkit/TextureProvenance.txt) | Original texture provenance record. |

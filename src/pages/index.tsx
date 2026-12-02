@@ -7,7 +7,7 @@ import styles from './index.module.css';
 
 export default function Home(): ReactNode {
   return (
-    <Layout title="Product documentation" description="Installation, integration guides, and material references for Aelichor Workshop products on Fab.">
+    <Layout title="Product documentation" description="Installation, navigation, gameplay testing, integration guides, and material references for Aelichor Workshop products on Fab.">
       <main>
         <header className={styles.hero}>
           <div className="container">
@@ -22,6 +22,40 @@ export default function Home(): ReactNode {
             <Heading as="h2" id="products-title">Product library</Heading>
             <span>Guides, examples, and reference</span>
           </div>
+          <article className={styles.product}>
+            <div className={`${styles.productArt} ${styles.navigationArt}`}>
+              <img src={useBaseUrl('/img/navigation-toolkit.svg')} alt="" width="120" height="120" />
+              <span>WORLD NAVIGATION TOOLKIT</span>
+            </div>
+            <div className={styles.productContent}>
+              <p className={styles.meta}>UNREAL ENGINE 5.8 <span>VERSION 1.0.0</span></p>
+              <Heading as="h3">World Navigation Toolkit</Heading>
+              <p>Give players a clear path through your world. Build minimaps, fullscreen maps, compass markers, local exploration fog, and multiplayer pings with customizable components and widgets.</p>
+              <div className={styles.tags}><span>Minimap &amp; fullscreen map</span><span>Compass markers</span><span>Exploration fog</span><span>Multiplayer pings</span></div>
+              <div className={styles.actions}>
+                <Link className="button button--primary" to="/docs/world-navigation-toolkit">Read the docs</Link>
+                <Link to="/docs/world-navigation-toolkit/quick-start">Quick start</Link>
+                <Link to="/docs/world-navigation-toolkit/maps-and-captures">Map integration</Link>
+              </div>
+            </div>
+          </article>
+          <article className={styles.product}>
+            <div className={`${styles.productArt} ${styles.cheatArt}`}>
+              <img src={useBaseUrl('/img/cheat-toolkit.svg')} alt="" width="120" height="120" />
+              <span>AELICHOR CHEAT TOOLKIT</span>
+            </div>
+            <div className={styles.productContent}>
+              <p className={styles.meta}>UNREAL ENGINE 5.7 / 5.8 <span>VERSION 1.0.0</span></p>
+              <Heading as="h3">Aelichor Cheat Toolkit</Heading>
+              <p>Get to the gameplay state you need to test. Add a runtime cheat menu, edit GAS attributes, control AI, and connect your inventory through project adapters.</p>
+              <div className={styles.tags}><span>Native Slate menu</span><span>19 console commands</span><span>GAS attributes</span><span>Multiplayer permissions</span></div>
+              <div className={styles.actions}>
+                <Link className="button button--primary" to="/docs/aelichor-cheat-toolkit">Read the docs</Link>
+                <Link to="/docs/aelichor-cheat-toolkit/quick-start">Quick start</Link>
+                <Link to="/docs/aelichor-cheat-toolkit/console-commands">Console commands</Link>
+              </div>
+            </div>
+          </article>
           <article className={styles.product}>
             <div className={styles.productArt}>
               <img src={useBaseUrl('/img/liquid-toolkit.svg')} alt="" width="120" height="120" />
@@ -40,8 +74,12 @@ export default function Home(): ReactNode {
             </div>
           </article>
           <div className={styles.resources}>
-            <div><Heading as="h2">Keep a reference close.</Heading><p>Download the searchable offline manual and full material data for Stylized Liquid Toolkit.</p></div>
-            <Link to="/docs/stylized-liquid-toolkit/downloads">Documentation downloads</Link>
+            <div><Heading as="h2">Keep a reference close.</Heading><p>Download searchable offline manuals and reference material for your products.</p></div>
+            <div className={styles.downloadLinks}>
+              <Link to="/docs/world-navigation-toolkit/downloads">Navigation Toolkit downloads</Link>
+              <Link to="/docs/aelichor-cheat-toolkit/downloads">Cheat Toolkit downloads</Link>
+              <Link to="/docs/stylized-liquid-toolkit/downloads">Liquid Toolkit downloads</Link>
+            </div>
           </div>
         </section>
       </main>

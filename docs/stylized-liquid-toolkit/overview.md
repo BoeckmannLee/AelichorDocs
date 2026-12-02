@@ -7,7 +7,7 @@ slug: /stylized-liquid-toolkit
 
 Version **1.0.1**, Unreal Engine **5.8**, validated on **Windows x64**. This manual describes the Fab release content, whose package mount is `/StylizedLiquidToolkit`. Some older project copies use different folder names.
 
-Start with [Quick start](quick-start.md), or [download the complete offline manual](pathname:///downloads/stylized-liquid-toolkit/Manual.html). Once saved, the manual needs no web connection. The [downloads page](downloads.md) includes the original Markdown, material inventory, and notices.
+Start with [Quick start](quick-start.md), or [open the complete offline manual](pathname:///downloads/stylized-liquid-toolkit/manual/). Once saved, the manual needs no web connection. The [downloads page](downloads.md) includes the original Markdown, material inventory, and notices.
 
 ## Learn and build
 
